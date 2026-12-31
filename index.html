@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top Deals Canada &amp; USA — Bons Plans Amazon &amp; AliExpress</title>
+  <meta name="description" content="Sélection quotidienne des meilleurs bons plans maison, cuisine, rangement et bureau sur Amazon Canada et AliExpress (Canada &amp; USA)." />
+  <meta property="og:title" content="Top Deals Canada &amp; USA — Bons Plans Maison, Cuisine &amp; Bureau" />
+  <meta property="og:description" content="Tous nos liens directs Amazon.ca et AliExpress en un seul clic !" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="brand-badge">TD</div>
+      <h1 id="site-title">Top Deals Canada</h1>
+      <p id="site-subtitle" class="subtitle">
+        Les meilleures trouvailles maison, cuisine, rangement &amp; bureau — liens directs vérifiés.
+      </p>
+
+      <div class="market-switch" role="tablist" aria-label="Choisir le marché">
+        <button class="market-btn active" data-market="CA" role="tab" aria-selected="true">
+          🇨🇦 Canada (FR)
+        </button>
+        <button class="market-btn" data-market="US" role="tab" aria-selected="false">
+          🇺🇸 USA (EN)
+        </button>
+      </div>
+
+      <div class="social-links">
+        <a href="https://ca.pinterest.com/hycham/top-deals-amazon-canada/" target="_blank" rel="noopener noreferrer" class="social-pill">Pinterest</a>
+        <a href="https://www.facebook.com/profile.php?id=61584273165990" target="_blank" rel="noopener noreferrer" class="social-pill">Facebook</a>
+        <a href="https://www.instagram.com/sam12346565/" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram</a>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="Recherche et filtres">
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="search-input" type="search" placeholder="Rechercher un produit (ex. lampe, café, rangement)..." autocomplete="off" />
+      </div>
+      <div id="category-chips" class="chips" role="group" aria-label="Catégories"></div>
+    </section>
+
+    <div class="results-bar">
+      <span id="results-count">Chargement des bons plans…</span>
+      <span id="disclosure-mini" class="disclosure-mini">#lienaffilié · #pub</span>
+    </div>
+
+    <main id="deals-grid" class="deals-grid" aria-live="polite"></main>
+
+    <footer class="site-footer">
+      <p id="footer-disclosure">
+        <strong>Transparence affiliée :</strong> En tant que Partenaire Amazon et affilié AliExpress, nous réalisons un bénéfice sur les achats remplissant les conditions requises, sans aucun coût supplémentaire pour vous. Les prix et disponibilités peuvent évoluer à tout moment sur les sites marchands.
+      </p>
+      <p class="copyright">© <span id="year"></span> Top Deals Canada &amp; LifeDesignCA</p>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
